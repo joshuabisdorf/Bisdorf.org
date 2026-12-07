@@ -183,13 +183,18 @@ export function getProjectClassificationValue(
   return getProjectClassificationSlug(project);
 }
 
-/** Format the classification label, including a course code when present. */
+/** Format the classification label with the program and class name, without course numbers. */
 export function getProjectClassificationLabel(
-  project: Pick<Project, 'courseCode' | 'classification'>,
+  project: Pick<Project, 'organization' | 'courseCode' | 'classification'>,
 ): string {
-  return project.courseCode
-    ? `${project.courseCode} — ${project.classification}`
-    : project.classification;
+  const program =
+    project.organization === 'University of Michigan' && project.courseCode?.startsWith('EECS')
+      ? 'EECS'
+      : project.organization === 'University of Texas at Austin'
+        ? 'MSCSO'
+        : null;
+
+  return program ? `${program} — ${project.classification}` : project.classification;
 }
 
 /**
