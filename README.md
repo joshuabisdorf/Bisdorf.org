@@ -20,7 +20,7 @@ programming language. Every project uses a shared detail-page template and its o
 Use Node.js **22.22.0 or newer** (see **.nvmrc**) and npm.
 
 ```bash
-git clone https://github.com/joshuabisdorf/Bisdorf.org.git
+git clone https://github.com/joshuabisdorf/bisdorf-org.git
 cd Bisdorf.org
 npm ci
 npm run dev
@@ -101,7 +101,7 @@ documents the separately maintained security gateway. Its project text and relea
 in **data/projects.sql** and **data/project-details.sql**, not in this site's README.
 
 The current stable gateway release is
-[Secure AI Gateway v1.0.1](https://github.com/joshuabisdorf/Secure-AI-Gateway/releases/tag/v1.0.1).
+[Secure AI Gateway v1.0.1](https://github.com/joshuabisdorf/secure-ai-gateway/releases/tag/v1.0.1).
 Use the upstream release and version-tagged architecture documents for release-specific claims;
 keep earlier releases available as historical resources.
 
