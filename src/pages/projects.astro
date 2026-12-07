@@ -29,6 +29,12 @@ const getProjectLanguages = (technologies: string[]) =>
 const projectLanguageOptions = projectLanguageNames.filter((language) =>
   projects.some((project) => project.technologies.includes(language)),
 );
+const projectOrganizationOptions = [...new Set(projects.map((project) => project.organization))]
+  .sort((a, b) => a.localeCompare(b))
+  .map((organization) => ({
+    label: organization,
+    value: getProjectClassificationSlug(organization),
+  }));
 const sortedCourseClassificationOptions = getProjectCourseClassificationOptions(projects);
 const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.title));
 ---
@@ -50,8 +56,9 @@ const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.titl
             <span>Organization</span>
             <select id="project-organization">
               <option value="all">All organizations</option>
-              <option value="personal">Personal</option>
-              <option value="university-of-michigan">University of Michigan</option>
+              {projectOrganizationOptions.map((option) => (
+                <option value={option.value}>{option.label}</option>
+              ))}
             </select>
           </label>
 
