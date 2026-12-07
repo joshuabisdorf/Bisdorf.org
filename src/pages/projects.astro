@@ -128,7 +128,6 @@ const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.titl
         {sortedProjects.map((project) => {
           const image = getProjectImage(project);
           const classificationLabel = project.classification;
-          const classificationCode = project.courseCode ?? project.classification;
           const classificationValue = project.detail.slug;
           const organizationLabel = project.organization;
           const organizationValue = getProjectClassificationSlug(project.organization);
@@ -143,7 +142,6 @@ const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.titl
             ...project.technologies,
             organizationLabel,
             classificationLabel,
-            classificationCode,
             seasonLabel,
             ...projectLanguages,
           ]
