@@ -60,7 +60,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('a-n
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('a-new-heap', 'Streaming Algorithms', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('a-new-heap', 'Simulation', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('a-new-heap', 'Project specification', 'https://eecs281staff.github.io/p2-a-new-heap/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('a-new-heap', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-281_Project-2a_A-new-heap', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('a-new-heap', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-data-structures-and-algorithms-project02a-a-new-heap', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('a2-go', 'A2-GO!', 'University of Michigan', 'Extended Reality for Social Impact', 'EECS 440', 'Winter 2025', 'Location-based augmented reality game built with Unity.', 'eecs-440', '/projects/umich/eecs-440/a2-go', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -100,7 +100,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('adv
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('advanced-lc2k-assembler', 'Symbol Tables', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('advanced-lc2k-assembler', 'Relocation Metadata', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('advanced-lc2k-assembler', 'Project specification', 'https://eecs370.github.io/project_2_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('advanced-lc2k-assembler', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-2a', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('advanced-lc2k-assembler', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project02a-advanced-lc2k-assembler', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('application-security-exploits', 'Application Security Exploits', 'University of Michigan', 'Computer Security', 'EECS 388', 'Fall 2024', 'Application-level security project involving vulnerabilities, exploitation, and mitigation concepts.', 'eecs-388', '/projects/umich/eecs-388/application-security-exploits', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -121,7 +121,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('app
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('application-security-exploits', 'Buffer Overflows', 5);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('application-security-exploits', 'Exploit Development', 6);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('application-security-exploits', 'Project specification', 'https://eecs388.org/projects/appsec.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('application-security-exploits', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-388_Project-4', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('application-security-exploits', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-security-project04-application-security-exploits', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('back-to-the-ship', 'Back to the Ship!', 'University of Michigan', 'Data Structures and Algorithms', 'EECS 281', 'Winter 2023', 'Algorithmic search/pathfinding-style project.', 'eecs-281', '/projects/umich/eecs-281/back-to-the-ship', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -141,7 +141,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('bac
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('back-to-the-ship', 'Path Reconstruction', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('back-to-the-ship', 'Command-Line Interfaces', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('back-to-the-ship', 'Project specification', 'https://eecs281staff.github.io/p1-back-to-the-ship/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('back-to-the-ship', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-281_Project-1_Back-to-the-ship', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('back-to-the-ship', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-data-structures-and-algorithms-project01-back-to-the-ship', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('bisdorf-org', 'Bisdorf.org', 'Personal', 'Open Source', NULL, 'Summer 2026', 'Personal portfolio website for presenting experience, education, projects, resume, and contact information.', 'open-source', '/projects/personal/open-source/bisdorf-org', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -162,7 +162,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('bis
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('bisdorf-org', 'Node.js', 5);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('bisdorf-org', 'GitHub', 6);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('bisdorf-org', 'Live website', 'https://www.bisdorf.org/', 'website', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('bisdorf-org', 'GitHub repository', 'https://github.com/joshuabisdorf/Bisdorf.org', 'repository', NULL, 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('bisdorf-org', 'GitHub repository', 'https://github.com/joshuabisdorf/bisdorf-org', 'repository', NULL, 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('cache-simulator', 'Cache Simulator', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Cache behavior simulator for computer organization concepts.', 'eecs-370', '/projects/umich/eecs-370/cache-simulator', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -181,7 +181,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('cac
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('cache-simulator', 'Memory Hierarchy', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('cache-simulator', 'Address Tracing', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('cache-simulator', 'Project specification', 'https://eecs370.github.io/project_4_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('cache-simulator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-4', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('cache-simulator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project04-cache-simulator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('combinational-calculator', 'Combinational Calculator', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Combinational logic calculator built from digital logic components.', 'eecs-270', '/projects/umich/eecs-270/combinational-calculator', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -200,7 +200,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('com
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('combinational-calculator', 'Arithmetic Circuits', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('combinational-calculator', 'Testbenches', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('combinational-calculator', 'Project specification', 'https://www.eecs270.org/p3_combinational_calculator.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('combinational-calculator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270-Project-4_Combinational-calculator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('combinational-calculator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project04-combinational-calculator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('cryptography-attacks', 'Cryptography Attacks', 'University of Michigan', 'Computer Security', 'EECS 388', 'Fall 2024', 'Applied cryptography project for EECS 388.', 'eecs-388', '/projects/umich/eecs-388/cryptography-attacks', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -219,7 +219,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('cry
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('cryptography-attacks', 'Public-Key Cryptography', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('cryptography-attacks', 'Security Analysis', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('cryptography-attacks', 'Project specification', 'https://eecs388.org/projects/crypto.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('cryptography-attacks', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-388_Project-1', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('cryptography-attacks', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-security-project01-cryptography-attacks', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('cse-simulator-vr-game', 'CSE Simulator VR Game', 'University of Michigan', 'Extended Reality for Social Impact', 'EECS 440', 'Winter 2025', 'Virtual reality simulator game built with Unreal Engine.', 'eecs-440', '/projects/umich/eecs-440/cse-simulator-vr-game', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -276,7 +276,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('deb
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('debugging-automation', 'Coverage Analysis', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('debugging-automation', 'Automation', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('debugging-automation', 'Project specification', 'https://eecs481.org/hw5.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('debugging-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-481_Homework-5', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('debugging-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework05-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('decrypting-blockchain-the-art-of-the-steal', 'Decrypting Blockchain: The Art of the Steal', 'University of Michigan', 'Cryptography', 'EECS 475', 'Winter 2025', 'Research project analyzing blockchain security, privacy, Monero traceability, and cryptocurrency scams.', 'eecs-475', '/projects/umich/eecs-475/decrypting-blockchain-the-art-of-the-steal', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -318,7 +318,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('def
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('defect-detection', 'Cppcheck', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('defect-detection', 'Defect Detection', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('defect-detection', 'Project specification', 'https://eecs481.org/hw4.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('defect-detection', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-481_Homework-4', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('defect-detection', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework04-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('detecting-dirty-dish-culprits', 'Detecting Dirty Dish Culprits', 'University of Michigan', 'Computer Vision', 'EECS 442', 'Fall 2024', 'Computer vision system that flags timestamps where people likely leave dirty dishes without washing them.', 'eecs-442', '/projects/umich/eecs-442/detecting-dirty-dish-culprits', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -342,7 +342,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('det
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('detecting-dirty-dish-culprits', 'Action Classification', 6);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('detecting-dirty-dish-culprits', 'View final report', '/project-artifacts/eecs-442/detecting-dirty-dish-culprits/Detecting-Dirty-Dish-Culprits_Final-Report.pdf', 'artifact', 'PDF report describing the motivation, method, experiments, and conclusions.', 0);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('detecting-dirty-dish-culprits', 'View final presentation', '/project-artifacts/eecs-442/detecting-dirty-dish-culprits/Detecting-Dirty-Dish-Culprits_Final-Presentation.pdf', 'artifact', 'PDF slide deck summarizing the project approach and results.', 1);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('detecting-dirty-dish-culprits', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-442_Dishwashing_ethically', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 2);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('detecting-dirty-dish-culprits', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-vision-project01-detecting-dirty-dish-culprits', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 2);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('digital-forensics', 'Digital Forensics', 'University of Michigan', 'Computer Security', 'EECS 388', 'Fall 2024', 'Digital forensics project involving investigation and evidence analysis.', 'eecs-388', '/projects/umich/eecs-388/digital-forensics', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -364,7 +364,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('dig
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('digital-forensics', 'Evidence Recovery', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('digital-forensics', 'Security Analysis', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('digital-forensics', 'Project specification', 'https://eecs388.org/projects/forensics.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('digital-forensics', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-388_Project-5', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('digital-forensics', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-security-project05-digital-forensics', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('euchre', 'Euchre', 'University of Michigan', 'Programming and Data Structures', 'EECS 280', 'Fall 2022', 'Card game simulation project involving object-oriented design and game logic.', 'eecs-280', '/projects/umich/eecs-280/euchre', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -383,7 +383,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('euc
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('euchre', 'Polymorphism', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('euchre', 'Testing', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('euchre', 'Project specification', 'https://eecs280staff.github.io/euchre/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('euchre', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-280_Project-3_EUCHRE', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('euchre', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-programming-and-data-structures-project03-euchre', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('image-processing', 'Image Processing', 'University of Michigan', 'Programming and Data Structures', 'EECS 280', 'Fall 2022', 'Image manipulation and processing project.', 'eecs-280', '/projects/umich/eecs-280/image-processing', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -404,7 +404,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('ima
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('image-processing', 'Matrix Manipulation', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('image-processing', 'Command-Line Interfaces', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('image-processing', 'Project specification', 'https://eecs280staff.github.io/image-processing/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('image-processing', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-280_Project-2_CV', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('image-processing', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-programming-and-data-structures-project02-computer-vision', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('instruction-level-lc2k-simulator', 'Instruction-Level LC2K Simulator', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Simulator for executing LC2K instructions at the instruction level.', 'eecs-370', '/projects/umich/eecs-370/instruction-level-lc2k-simulator', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -425,7 +425,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('ins
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('instruction-level-lc2k-simulator', 'Machine Code', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('instruction-level-lc2k-simulator', 'Computer Architecture', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('instruction-level-lc2k-simulator', 'Project specification', 'https://eecs370.github.io/project_1_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('instruction-level-lc2k-simulator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-1s', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('instruction-level-lc2k-simulator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project01s-instruction-level-lc2k-simulator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('lc2k-assembler', 'LC2K Assembler', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Assembler that translates LC2K assembly into machine code.', 'eecs-370', '/projects/umich/eecs-370/lc2k-assembler', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -446,7 +446,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-assembler', 'Machine Code', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-assembler', 'Symbol Resolution', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-assembler', 'Project specification', 'https://eecs370.github.io/project_1_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-assembler', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-1a', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-assembler', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project01a-lc2k-assembler', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('lc2k-linker', 'LC2K Linker', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Linker for combining LC2K object files.', 'eecs-370', '/projects/umich/eecs-370/lc2k-linker', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -468,7 +468,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-linker', 'Symbol Resolution', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-linker', 'Relocation Metadata', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-linker', 'Project specification', 'https://eecs370.github.io/project_2_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-linker', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-2l', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-linker', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project02l-lc2k-linker', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('lc2k-pipeline', 'LC2K Pipeline', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Pipeline simulator for LC2K processor behavior.', 'eecs-370', '/projects/umich/eecs-370/lc2k-pipeline', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -490,7 +490,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-pipeline', 'Forwarding', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-pipeline', 'Branch Prediction', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-pipeline', 'Project specification', 'https://eecs370.github.io/project_3_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-pipeline', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-3', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-pipeline', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project03-lc2k-pipeline', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('lc2k-recursive-function', 'LC2K Recursive Function', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Recursive function implemented at the LC2K assembly level.', 'eecs-370', '/projects/umich/eecs-370/lc2k-recursive-function', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -511,7 +511,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-recursive-function', 'Calling Conventions', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('lc2k-recursive-function', 'Low-Level Programming', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-recursive-function', 'Project specification', 'https://eecs370.github.io/project_2_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-recursive-function', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-2r', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('lc2k-recursive-function', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project02r-lc2k-recursive-function', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('machine-learning-classifier', 'Machine Learning Classifier', 'University of Michigan', 'Programming and Data Structures', 'EECS 280', 'Fall 2022', 'Introductory machine learning classifier project.', 'eecs-280', '/projects/umich/eecs-280/machine-learning-classifier', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -532,7 +532,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('mac
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('machine-learning-classifier', 'Text Classification', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('machine-learning-classifier', 'Data Processing', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('machine-learning-classifier', 'Project specification', 'https://eecs280staff.github.io/ml-classifier/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('machine-learning-classifier', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-280_Project-5_ML', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('machine-learning-classifier', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-programming-and-data-structures-project05-machine-learning', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('multiplication-in-assembly', 'Multiplication in Assembly', 'University of Michigan', 'Computer Organization', 'EECS 370', 'Fall 2024', 'Multiplication routine implemented in LC2K assembly.', 'eecs-370', '/projects/umich/eecs-370/multiplication-in-assembly', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -553,7 +553,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('mul
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('multiplication-in-assembly', 'Computer Organization', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('multiplication-in-assembly', 'Control Flow', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('multiplication-in-assembly', 'Project specification', 'https://eecs370.github.io/project_1_spec/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('multiplication-in-assembly', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-370_Project-1m', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('multiplication-in-assembly', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-organization-project01m-lc2k-pipeline-simulator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('mutation-testing', 'Mutation Testing', 'University of Michigan', 'Software Engineering', 'EECS 481', 'Winter 2025', 'Software testing project focused on mutation testing and test-suite quality.', 'eecs-481', '/projects/umich/eecs-481/mutation-testing', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -575,7 +575,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('mut
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('mutation-testing', 'Test Quality', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('mutation-testing', 'Automation', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('mutation-testing', 'Project specification', 'https://eecs481.org/hw3.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('mutation-testing', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-481_Homework-3', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('mutation-testing', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework03-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('network-security', 'Network Security', 'University of Michigan', 'Computer Security', 'EECS 388', 'Fall 2024', 'Network security project involving networking attacks, defenses, or protocols.', 'eecs-388', '/projects/umich/eecs-388/network-security', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -597,7 +597,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('net
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('network-security', 'Attacks', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('network-security', 'Defenses', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('network-security', 'Project specification', 'https://eecs388.org/projects/networking.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('network-security', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-388_Project-3', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('network-security', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-security-project03-network-security', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('office-hours-queue-web-app', 'Office Hours Queue', 'University of Michigan', 'Programming and Data Structures', 'EECS 280', 'Fall 2022', 'Office-hours queue web server project involving linked lists, iterators, JSON, and REST-style request handling.', 'eecs-280', '/projects/umich/eecs-280/office-hours-queue-web-app', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -619,7 +619,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('off
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('office-hours-queue-web-app', 'REST APIs', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('office-hours-queue-web-app', 'JSON', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('office-hours-queue-web-app', 'Project specification', 'https://eecs280staff.github.io/p4-web/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('office-hours-queue-web-app', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-280_Project-4_WEB', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('office-hours-queue-web-app', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-programming-and-data-structures-project04-web', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('open-source-contribution', 'Open Source Contribution', 'University of Michigan', 'Software Engineering', 'EECS 481', 'Winter 2025', 'Open-source contribution project involving Signal Desktop.', 'eecs-481', '/projects/umich/eecs-481/open-source-contribution', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -663,7 +663,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('pok
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('pokemon', 'Branch and Bound', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('pokemon', 'Optimization', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('pokemon', 'Project specification', 'https://eecs281staff.github.io/p4-pokemon/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('pokemon', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-281_Project-4_Pokemon', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('pokemon', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-data-structures-and-algorithms-project04-pokemon', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('priority-queues', 'Priority Queues', 'University of Michigan', 'Data Structures and Algorithms', 'EECS 281', 'Winter 2023', 'Priority queue implementation and comparison project.', 'eecs-281', '/projects/umich/eecs-281/priority-queues', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -685,7 +685,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('pri
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('priority-queues', 'Data Structures', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('priority-queues', 'Performance Analysis', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('priority-queues', 'Project specification', 'https://eecs281staff.github.io/p2b-priority-queues/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('priority-queues', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-281_Project-2b_Priority-queues', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('priority-queues', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-data-structures-and-algorithms-project02b-priority-queues', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('renee', 'Renee', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Digital logic design project from the Robbie/Renee sequence.', 'eecs-270', '/projects/umich/eecs-270/renee', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -704,7 +704,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('ren
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('renee', 'Datapath Design', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('renee', 'Testbenches', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('renee', 'Project specification', 'https://www.eecs270.org/p2_renee.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('renee', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270_Project-3b-Renee', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('renee', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project03b-renee', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('ring-oscillator', 'Ring Oscillator', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Digital logic timing and delay project involving a ring oscillator.', 'eecs-270', '/projects/umich/eecs-270/ring-oscillator', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -725,7 +725,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('rin
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('ring-oscillator', 'Timing Analysis', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('ring-oscillator', 'Circuit Delay', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('ring-oscillator', 'Project specification', 'https://www.eecs270.org/p4_timing_and_delay.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('ring-oscillator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270_Project-2_Timing-and-delay', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('ring-oscillator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project02-timing-and-delay', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('robbie', 'Robbie', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Digital logic design project from the Robbie/Renee sequence.', 'eecs-270', '/projects/umich/eecs-270/robbie', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -744,7 +744,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('rob
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('robbie', 'Datapath Design', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('robbie', 'Testbenches', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('robbie', 'Project specification', 'https://www.eecs270.org/p2_robbie.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('robbie', 'GitHub repository', 'https://github.com/joshuabisdorf/EECS-270_Project-3a_Robbie', 'repository', NULL, 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('robbie', 'GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project03a-robbie', 'repository', NULL, 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('selector', 'Selector', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Selector/multiplexer-style digital logic project.', 'eecs-270', '/projects/umich/eecs-270/selector', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -765,7 +765,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('sel
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('selector', 'Combinational Circuits', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('selector', 'Testbenches', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('selector', 'Project specification', 'https://www.eecs270.org/p1_selector.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('selector', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270_Project-1_Selector', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('selector', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project01-selector', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('sequential-calculator', 'Sequential Calculator', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Sequential logic calculator project.', 'eecs-270', '/projects/umich/eecs-270/sequential-calculator', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -787,7 +787,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('seq
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('sequential-calculator', 'Arithmetic Circuits', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('sequential-calculator', 'Testbenches', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('sequential-calculator', 'Project specification', 'https://www.eecs270.org/p7_sequential_calculator.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('sequential-calculator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270-Project-7_Sequential-calculator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('sequential-calculator', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project07-sequential-calculator', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('sillyql', 'SillyQL', 'University of Michigan', 'Data Structures and Algorithms', 'EECS 281', 'Winter 2023', 'Simplified SQL/database-style project.', 'eecs-281', '/projects/umich/eecs-281/sillyql', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -809,7 +809,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('sil
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('sillyql', 'Query Processing', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('sillyql', 'Table Joins', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('sillyql', 'Project specification', 'https://eecs281staff.github.io/p3-sillyql/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('sillyql', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-281_Project-3_SillyQL', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('sillyql', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-data-structures-and-algorithms-project03-sillyql', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('solar-powered-emergency-beacon', 'Solar Powered Emergency Beacon', 'University of Michigan', 'Solar Energy and Wireless Systems', 'ENGR 100', 'Winter 2023', 'Arduino-based solar emergency beacon prototype with GPS, Bluetooth transmission, LCD output, and power testing.', 'engr-100', '/projects/umich/engr-100/solar-powered-emergency-beacon', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -853,7 +853,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('sta
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('statistics-engine', 'Data Processing', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('statistics-engine', 'Unit Testing', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('statistics-engine', 'Project specification', 'https://eecs280staff.github.io/stats/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('statistics-engine', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-280_Project-1_STATS', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('statistics-engine', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-programming-and-data-structures-project01-statistics', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('statistics-toolkit', 'Statistics Toolkit', 'University of Michigan', 'Data Structures and Algorithms', 'EECS 281', 'Winter 2023', 'Statistics warmup/project for data structures and algorithms.', 'eecs-281', '/projects/umich/eecs-281/statistics-toolkit', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -874,7 +874,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('sta
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('statistics-toolkit', 'Algorithm Analysis', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('statistics-toolkit', 'Command-Line Interfaces', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('statistics-toolkit', 'Project specification', 'https://eecs281staff.github.io/p0-statistics/', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('statistics-toolkit', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-281_Project-0_Statistics', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('statistics-toolkit', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-data-structures-and-algorithms-project00-statistics', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('test-automation', 'Test Automation', 'University of Michigan', 'Software Engineering', 'EECS 481', 'Winter 2025', 'Software engineering project focused on automated testing.', 'eecs-481', '/projects/umich/eecs-481/test-automation', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -896,7 +896,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('tes
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-automation', 'Regression Testing', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-automation', 'Coverage Analysis', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-automation', 'Project specification', 'https://eecs481.org/hw2.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-481_Homework-2', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework02-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('test-coverage', 'Test Coverage', 'University of Michigan', 'Software Engineering', 'EECS 481', 'Winter 2025', 'Software engineering project focused on measuring and improving test coverage.', 'eecs-481', '/projects/umich/eecs-481/test-coverage', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -918,7 +918,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('tes
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-coverage', 'Branch Coverage', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-coverage', 'Coverage Tools', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-coverage', 'Project specification', 'https://eecs481.org/hw1.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-coverage', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-481_Homework-1', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-coverage', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework01-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('traffic-light-controller', 'Traffic Light Controller', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Finite-state-machine-style traffic light controller project.', 'eecs-270', '/projects/umich/eecs-270/traffic-light-controller', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -939,7 +939,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('tra
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('traffic-light-controller', 'Control Logic', 3);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('traffic-light-controller', 'Testbenches', 4);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('traffic-light-controller', 'Project specification', 'https://www.eecs270.org/p6_tlc.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('traffic-light-controller', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270-Project-6_Traffic-light-controller', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('traffic-light-controller', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project06-traffic-light-controller', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('up-down-counter', 'Up-Down Counter', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Sequential counter circuit that counts up and down.', 'eecs-270', '/projects/umich/eecs-270/up-down-counter', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -961,7 +961,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('up-
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('up-down-counter', 'Clocked Logic', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('up-down-counter', 'Testbenches', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('up-down-counter', 'Project specification', 'https://www.eecs270.org/p5_up_down_counter.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('up-down-counter', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-270-Project-5_Up-down-counter', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('up-down-counter', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-logic-design-project05-up-down-counter', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('web-security', 'Web Security', 'University of Michigan', 'Computer Security', 'EECS 388', 'Fall 2024', 'Web security project involving common web vulnerabilities and defenses.', 'eecs-388', '/projects/umich/eecs-388/web-security', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -981,7 +981,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('web
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('web-security', 'Cross-Site Scripting', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('web-security', 'SQL Injection', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('web-security', 'Project specification', 'https://eecs388.org/projects/web.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('web-security', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/EECS-388_Project-2', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('web-security', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-computer-security-project02-web-security', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 
 
@@ -1005,35 +1005,35 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('sec
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('secure-ai-gateway', 'Terraform', 6);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('secure-ai-gateway', 'OpenTelemetry', 7);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('secure-ai-gateway', 'Prometheus', 8);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'GitHub repository', 'https://github.com/joshuabisdorf/Secure-AI-Gateway', 'repository', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'v1.0.1 release notes', 'https://github.com/joshuabisdorf/Secure-AI-Gateway/releases/tag/v1.0.1', 'resource', NULL, 1);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'Architecture review', 'https://github.com/joshuabisdorf/Secure-AI-Gateway/blob/v1.0.1/docs/architecture.md', 'resource', NULL, 2);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'v1.0.0 historical release', 'https://github.com/joshuabisdorf/Secure-AI-Gateway/releases/tag/v1.0.0', 'resource', 'Initial stable release, retained for comparison.', 3);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'GitHub repository', 'https://github.com/joshuabisdorf/secure-ai-gateway', 'repository', NULL, 0);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'v1.0.1 release notes', 'https://github.com/joshuabisdorf/secure-ai-gateway/releases/tag/v1.0.1', 'resource', NULL, 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'Architecture review', 'https://github.com/joshuabisdorf/secure-ai-gateway/blob/v1.0.1/docs/architecture.md', 'resource', NULL, 2);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('secure-ai-gateway', 'v1.0.0 historical release', 'https://github.com/joshuabisdorf/secure-ai-gateway/releases/tag/v1.0.0', 'resource', 'Initial stable release, retained for comparison.', 3);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('virtualization-vmm', 'Virtual Machine Monitor', 'MSCSO', 'Virtualization', NULL, 'Fall 2026', 'Low-level virtual machine monitor with emulation, guest execution, logging, and test infrastructure.', 'virtualization', '/projects/mscso/virtualization/virtualization-vmm', 'dynamic', 0, '/images/project-card-thumbnails/bisdorf-org.webp', 'Virtual Machine Monitor project thumbnail', 'Virtual Machine Monitor', '#8ab4ff', '## Overview: A low-level virtualization project implementing a virtual machine monitor and its supporting guest, runner, emulator, and test components.');
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-vmm', 'C', 0);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-vmm', 'Virtualization', 1);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-vmm', 'Emulation', 2);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-vmm', 'Operating Systems', 3);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-vmm', 'GitHub repository', 'https://github.com/joshuabisdorf/virtualization-vmm', 'repository', 'Private repository.', 0);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-vmm', 'GitHub repository', 'https://github.com/joshuabisdorf/utexas-mscso-virtualization-project01-virtual-machine-monitor', 'repository', 'Private repository.', 0);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('virtualization-containers', 'Container Runtime', 'MSCSO', 'Virtualization', NULL, 'Fall 2026', 'Container runtime project with isolated execution, networking, filesystem setup, and test tooling.', 'virtualization', '/projects/mscso/virtualization/virtualization-containers', 'dynamic', 0, '/images/project-card-thumbnails/bisdorf-org.webp', 'Container Runtime project thumbnail', 'Container Runtime', '#8ab4ff', '## Overview: A systems project exploring container runtime behavior through isolated processes, runtime support, networking, root filesystem setup, and automated tests.');
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-containers', 'C', 0);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-containers', 'Linux Containers', 1);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-containers', 'Namespaces', 2);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-containers', 'Shell', 3);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-containers', 'GitHub repository', 'https://github.com/joshuabisdorf/virtualization-containers', 'repository', 'Private repository.', 0);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-containers', 'GitHub repository', 'https://github.com/joshuabisdorf/utexas-mscso-virtualization-project02-container-runtime', 'repository', 'Private repository.', 0);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('virtualization-unikernel', 'Unikernel Runtime', 'MSCSO', 'Virtualization', NULL, 'Fall 2026', 'Unikernel application and deployment project built around a specialized library operating system.', 'virtualization', '/projects/mscso/virtualization/virtualization-unikernel', 'dynamic', 0, '/images/project-card-thumbnails/bisdorf-org.webp', 'Unikernel Runtime project thumbnail', 'Unikernel Runtime', '#8ab4ff', '## Overview: A unikernel project covering application configuration, library operating system integration, deployment, and runtime observation.');
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-unikernel', 'C', 0);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-unikernel', 'Unikraft', 1);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-unikernel', 'Python', 2);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-unikernel', 'Library Operating Systems', 3);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-unikernel', 'GitHub repository', 'https://github.com/joshuabisdorf/virtualization-unikernel', 'repository', 'Private repository.', 0);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-unikernel', 'GitHub repository', 'https://github.com/joshuabisdorf/utexas-mscso-virtualization-project03-unikernel-runtime', 'repository', 'Private repository.', 0);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('virtualization-serverless', 'Serverless Platform', 'MSCSO', 'Virtualization', NULL, 'Fall 2026', 'Serverless execution project combining a platform layer, containerized setup, and runner-based tests.', 'virtualization', '/projects/mscso/virtualization/virtualization-serverless', 'dynamic', 0, '/images/project-card-thumbnails/bisdorf-org.webp', 'Serverless Platform project thumbnail', 'Serverless Platform', '#8ab4ff', '## Overview: A serverless systems project focused on function execution, platform orchestration, containerized setup, and repeatable integration tests.');
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-serverless', 'Python', 0);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-serverless', 'Docker', 1);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-serverless', 'C', 2);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('virtualization-serverless', 'Serverless Computing', 3);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-serverless', 'GitHub repository', 'https://github.com/joshuabisdorf/virtualization-serverless', 'repository', 'Private repository.', 0);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('virtualization-serverless', 'GitHub repository', 'https://github.com/joshuabisdorf/utexas-mscso-virtualization-project04-serverless-platform', 'repository', 'Private repository.', 0);
