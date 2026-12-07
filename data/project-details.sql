@@ -131,3 +131,23 @@ INSERT INTO project_highlights (project_id, body, position) VALUES ('virtualizat
 INSERT INTO project_page_copy (project_id, overview, what_built) VALUES ('virtualization-serverless', 'This project explores the systems behind serverless execution, including function startup, platform coordination, and containerized support services.', 'I built the serverless platform layer, setup container, runner, and test suite used to exercise function execution behavior.');
 INSERT INTO project_highlights (project_id, body, position) VALUES ('virtualization-serverless', 'Implemented a Python platform layer for serverless execution workflows.', 0);
 INSERT INTO project_highlights (project_id, body, position) VALUES ('virtualization-serverless', 'Added Docker-based setup and C runner support with automated integration tests.', 1);
+
+INSERT INTO project_page_copy (project_id, overview, what_built) VALUES ('deep-learning-homework01', 'This homework established core PyTorch fluency through tensor manipulation, a nearest neighbor classifier, and a small forecasting model.', 'I implemented TorchScript-compatible tensor operations, built a nearest neighbor classifier, and created a weather forecasting interface using Austin temperature measurements.');
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework01', 'Reimplemented foundational tensor operations using PyTorch only.', 0);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework01', 'Implemented nearest neighbor data processing and classification.', 1);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework01', 'Built a temperature forecasting model around sequential weather measurements.', 2);
+
+INSERT INTO project_page_copy (project_id, overview, what_built) VALUES ('deep-learning-homework02', 'This homework moved from tensor fundamentals into training neural networks to classify six object categories in SuperTuxKart images.', 'I implemented the classification loss, linear and multilayer models, a deeper network, residual connections, training, checkpointing, and TensorBoard logging.');
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework02', 'Built linear, MLP, deep, and residual image classifiers in PyTorch.', 0);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework02', 'Trained models against SuperTuxKart image data and evaluated validation performance.', 1);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework02', 'Added experiment logging for loss and accuracy with TensorBoard.', 2);
+
+INSERT INTO project_page_copy (project_id, overview, what_built) VALUES ('deep-learning-homework03', 'This homework applied convolutional networks to practical computer vision tasks, combining classification with pixel-level road understanding.', 'I implemented convolutional models and training pipelines for SuperTuxKart classification, lane-boundary segmentation, and depth prediction used for road detection.');
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework03', 'Trained convolutional classifiers on SuperTuxKart images.', 0);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework03', 'Predicted lane-boundary segmentation masks and per-pixel depth.', 1);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework03', 'Evaluated road understanding with IoU and depth-error metrics.', 2);
+
+INSERT INTO project_page_copy (project_id, overview, what_built) VALUES ('deep-learning-homework04', 'This homework used learned planners to drive in SuperTuxKart from lane geometry or camera images.', 'I implemented MLP, Transformer, and CNN planners that predict future vehicle waypoints, along with the training and evaluation pipeline used to measure driving error.');
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework04', 'Built an MLP planner from ground-truth lane boundaries.', 0);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework04', 'Implemented a Transformer planner using waypoint queries and cross-attention.', 1);
+INSERT INTO project_highlights (project_id, body, position) VALUES ('deep-learning-homework04', 'Implemented a CNN planner that predicts waypoints directly from images.', 2);
