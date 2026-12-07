@@ -26,9 +26,9 @@ const projectLanguageNames = [
 ];
 const getProjectLanguages = (technologies: string[]) =>
   projectLanguageNames.filter((language) => technologies.includes(language));
-const projectLanguageOptions = projectLanguageNames.filter((language) =>
-  projects.some((project) => project.technologies.includes(language)),
-);
+const projectLanguageOptions = projectLanguageNames
+  .filter((language) => projects.some((project) => project.technologies.includes(language)))
+  .sort((a, b) => a.localeCompare(b));
 const projectOrganizationOptions = [...new Set(projects.map((project) => project.organization))]
   .sort((a, b) => a.localeCompare(b))
   .map((organization) => ({

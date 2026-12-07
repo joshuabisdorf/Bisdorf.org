@@ -215,13 +215,7 @@ export function getProjectCourseClassificationOptions(
   }
 
   return [...options.values()].sort((a, b) => {
-    const orgCompare = a.organization.localeCompare(b.organization);
-
-    if (orgCompare !== 0) {
-      return orgCompare;
-    }
-
-    return a.label.localeCompare(b.label);
+    return a.label.localeCompare(b.label) || a.organization.localeCompare(b.organization);
   });
 }
 
