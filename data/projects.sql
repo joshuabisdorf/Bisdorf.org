@@ -276,7 +276,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('deb
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('debugging-automation', 'Coverage Analysis', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('debugging-automation', 'Automation', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('debugging-automation', 'Project specification', 'https://eecs481.org/hw5.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('debugging-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework05-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('debugging-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework05-debugging-automation', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('decrypting-blockchain-the-art-of-the-steal', 'Decrypting Blockchain: The Art of the Steal', 'University of Michigan', 'Cryptography', 'EECS 475', 'Winter 2025', 'Research project analyzing blockchain security, privacy, Monero traceability, and cryptocurrency scams.', 'eecs-475', '/projects/umich/eecs-475/decrypting-blockchain-the-art-of-the-steal', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -318,7 +318,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('def
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('defect-detection', 'Cppcheck', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('defect-detection', 'Defect Detection', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('defect-detection', 'Project specification', 'https://eecs481.org/hw4.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('defect-detection', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework04-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('defect-detection', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework04-defect-detection', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('detecting-dirty-dish-culprits', 'Detecting Dirty Dish Culprits', 'University of Michigan', 'Computer Vision', 'EECS 442', 'Fall 2024', 'Computer vision system that flags timestamps where people likely leave dirty dishes without washing them.', 'eecs-442', '/projects/umich/eecs-442/detecting-dirty-dish-culprits', 'static', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -575,7 +575,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('mut
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('mutation-testing', 'Test Quality', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('mutation-testing', 'Automation', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('mutation-testing', 'Project specification', 'https://eecs481.org/hw3.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('mutation-testing', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework03-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('mutation-testing', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework03-mutation-testing', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('network-security', 'Network Security', 'University of Michigan', 'Computer Security', 'EECS 388', 'Fall 2024', 'Network security project involving networking attacks, defenses, or protocols.', 'eecs-388', '/projects/umich/eecs-388/network-security', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -896,7 +896,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('tes
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-automation', 'Regression Testing', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-automation', 'Coverage Analysis', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-automation', 'Project specification', 'https://eecs481.org/hw2.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework02-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-automation', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework02-test-automation', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('test-coverage', 'Test Coverage', 'University of Michigan', 'Software Engineering', 'EECS 481', 'Winter 2025', 'Software engineering project focused on measuring and improving test coverage.', 'eecs-481', '/projects/umich/eecs-481/test-coverage', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
@@ -918,7 +918,7 @@ INSERT INTO project_technologies (project_id, technology, position) VALUES ('tes
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-coverage', 'Branch Coverage', 4);
 INSERT INTO project_technologies (project_id, technology, position) VALUES ('test-coverage', 'Coverage Tools', 5);
 INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-coverage', 'Project specification', 'https://eecs481.org/hw1.html', 'specification', NULL, 0);
-INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-coverage', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework01-title-pending', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
+INSERT INTO project_resources (project_id, label, href, kind, note, position) VALUES ('test-coverage', 'School-restricted GitHub repository', 'https://github.com/joshuabisdorf/umich-eecs-software-engineering-homework01-test-coverage', 'repository', 'Private coursework repository; access is restricted. Contact me for more details.', 1);
 
 INSERT INTO projects (id, title, organization, classification, course_code, season, summary, detail_slug, detail_path, detail_mode, featured, image_src, image_alt, image_label, image_accent, body_markdown) VALUES ('traffic-light-controller', 'Traffic Light Controller', 'University of Michigan', 'Logic Design', 'EECS 270', 'Fall 2024', 'Finite-state-machine-style traffic light controller project.', 'eecs-270', '/projects/umich/eecs-270/traffic-light-controller', 'dynamic', 0, NULL, NULL, NULL, NULL, '## Overview
 
