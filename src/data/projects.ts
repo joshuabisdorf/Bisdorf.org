@@ -38,7 +38,6 @@ export type Project = {
   title: string;
   organization: string;
   classification: string;
-  courseCode?: string;
   season?: string;
   summary: string;
   technologies: string[];
@@ -63,7 +62,6 @@ export type ProjectCourseClassificationOption = {
   label: string;
   organization: string;
   classification: string;
-  courseCode?: string;
 };
 
 type SqlValue = string | number | null;
@@ -209,7 +207,6 @@ export function getProjectCourseClassificationOptions(
         label: getProjectClassificationLabel(project),
         organization: project.organization,
         classification: project.classification,
-        courseCode: project.courseCode,
       });
     }
   }
@@ -237,16 +234,15 @@ function loadProjectsFromSql(): Project[] {
     const title = asString(row[1]);
     const organization = asString(row[2]);
     const classification = asString(row[3]);
-    const courseCode = asOptionalString(row[4]);
-    const season = asOptionalString(row[5]);
-    const summary = asString(row[6]);
-    const detailSlug = asString(row[7]);
-    const detailPath = asString(row[8]);
-    const featured = Boolean(asNumber(row[10]));
-    const imageSrc = asOptionalString(row[11]);
-    const imageAlt = asOptionalString(row[12]);
-    const imageLabel = asOptionalString(row[13]);
-    const imageAccent = asOptionalString(row[14]);
+    const season = asOptionalString(row[4]);
+    const summary = asString(row[5]);
+    const detailSlug = asString(row[6]);
+    const detailPath = asString(row[7]);
+    const featured = Boolean(asNumber(row[9]));
+    const imageSrc = asOptionalString(row[10]);
+    const imageAlt = asOptionalString(row[11]);
+    const imageLabel = asOptionalString(row[12]);
+    const imageAccent = asOptionalString(row[13]);
     const image = buildImage({ imageSrc, imageAlt, imageLabel, imageAccent });
 
     drafts.set(id, {
@@ -254,7 +250,6 @@ function loadProjectsFromSql(): Project[] {
       title,
       organization,
       classification,
-      ...(courseCode ? { courseCode } : {}),
       ...(season ? { season } : {}),
       summary,
       technologies: [],
@@ -436,14 +431,13 @@ function normalizeProjectResource(project: ProjectDraft, resource: ResourceRow):
   };
 }
 
-/** Identify EECS coursework repository links that must be presented as restricted. */
+/** Identify University of Michigan coursework repository links that must be presented as restricted. */
 function isRestrictedCourseworkRepository(
-  project: Pick<Project, 'organization' | 'courseCode'>,
+  project: Pick<Project, 'organization'>,
   resource: ProjectResource,
 ): boolean {
   return (
     project.organization === 'University of Michigan' &&
-    Boolean(project.courseCode?.startsWith('EECS')) &&
     resource.kind === 'repository' &&
     Boolean(resource.href?.includes(courseRepositoryOwner))
   );
