@@ -24,12 +24,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
       <figure class="home-hero__portrait" aria-label="Professional headshot of Joshua A. Bisdorf">
         <img
-          src="/images/joshua-headshot.jpg"
+          src="/images/joshua-headshot-340.webp"
+          srcset="/images/joshua-headshot-340.webp 340w, /images/joshua-headshot-680.webp 680w, /images/joshua-headshot-1020.webp 1020w"
+          sizes="(max-width: 760px) 280px, 340px"
           alt="Professional headshot of Joshua A. Bisdorf"
           width="680"
           height="850"
           loading="eager"
-          decoding="async"
+          decoding="sync"
           fetchpriority="high"
         />
       </figure>
