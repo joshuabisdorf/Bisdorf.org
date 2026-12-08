@@ -130,6 +130,9 @@ const resumePdfPath = '/resume.pdf';
   }
 
   .resume-text-layer {
+    --scale-round-x: 1px;
+    --scale-round-y: 1px;
+    --min-font-size: 1;
     z-index: 2;
     overflow: hidden;
     line-height: 1;
@@ -142,6 +145,9 @@ const resumePdfPath = '/resume.pdf';
     color: transparent;
     white-space: pre;
     cursor: text;
+    font-size: calc(var(--total-scale-factor) * var(--min-font-size) * var(--font-height));
+    transform: rotate(var(--rotate, 0deg)) scaleX(var(--scale-x, 1))
+      scale(calc(1 / var(--min-font-size)));
     transform-origin: 0% 0%;
   }
 
@@ -180,11 +186,14 @@ const resumePdfPath = '/resume.pdf';
   }
 </style>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script define:vars={{ resumePdfPath }}>
-  const pdfUrl = resumePdfPath;
+<script>
+  import { getDocument, GlobalWorkerOptions, TextLayer, Util } from 'pdfjs-dist';
+  import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+  import type { PageViewport } from 'pdfjs-dist/types/src/display/page_viewport';
+
+  GlobalWorkerOptions.workerSrc = workerUrl;
   const renderTarget = document.getElementById('resume-render-target');
-  const downloadResumeButton = document.getElementById('download-resume');
+  const downloadResumeButton = document.querySelector<HTMLAnchorElement>('#download-resume');
 
   function getResumeDownloadFilename(date = new Date()) {
     const month = String(date.getMonth() + 1).padStart(2, '0');
@@ -203,13 +212,18 @@ const resumePdfPath = '/resume.pdf';
   updateResumeDownloadFilename();
   downloadResumeButton?.addEventListener('click', updateResumeDownloadFilename);
 
-  function createLinkAnnotation(annotation, viewport, pdfjsLib) {
-    const url = annotation.url || annotation.unsafeUrl;
+  function createLinkAnnotation(
+    annotation: { url?: string; rect?: number[] },
+    viewport: PageViewport,
+  ) {
+    const url = annotation.url;
     if (!url || !annotation.rect) return null;
 
-    const rectangle = pdfjsLib.Util.normalizeRect(
-      viewport.convertToViewportRectangle(annotation.rect),
-    );
+    const [x1, y1, x2, y2] = annotation.rect;
+    const rectangle = Util.normalizeRect([
+      ...viewport.convertToViewportPoint(x1, y1),
+      ...viewport.convertToViewportPoint(x2, y2),
+    ]);
 
     const link = document.createElement('a');
     link.className = 'resume-link-annotation';
@@ -226,19 +240,10 @@ const resumePdfPath = '/resume.pdf';
   }
 
   async function renderResume() {
-    if (!renderTarget) return;
+    if (!renderTarget || !downloadResumeButton) return;
 
     try {
-      const pdfjsLib = window.pdfjsLib;
-
-      if (!pdfjsLib) {
-        throw new Error('PDF.js failed to load');
-      }
-
-      pdfjsLib.GlobalWorkerOptions.workerSrc =
-        'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-
-      const pdf = await pdfjsLib.getDocument(pdfUrl).promise;
+      const pdf = await getDocument({ url: downloadResumeButton.href }).promise;
       renderTarget.innerHTML = '';
 
       for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
@@ -253,13 +258,16 @@ const resumePdfPath = '/resume.pdf';
         const canvas = document.createElement('canvas');
         const textLayer = document.createElement('div');
         const annotationLayer = document.createElement('div');
-        const context = canvas.getContext('2d');
 
         pageElement.className = 'resume-page';
         canvas.className = 'resume-canvas';
         textLayer.className = 'resume-text-layer textLayer';
         annotationLayer.className = 'resume-annotation-layer';
 
+        pageElement.style.setProperty(
+          '--total-scale-factor',
+          String(viewport.scale * viewport.userUnit),
+        );
         pageElement.style.width = `${Math.floor(viewport.width)}px`;
         pageElement.style.height = `${Math.floor(viewport.height)}px`;
         canvas.width = Math.floor(viewport.width * outputScale);
@@ -275,23 +283,21 @@ const resumePdfPath = '/resume.pdf';
         renderTarget.appendChild(pageElement);
 
         await page.render({
-          canvasContext: context,
+          canvas,
           viewport,
           transform: outputScale !== 1 ? [outputScale, 0, 0, outputScale, 0, 0] : undefined,
         }).promise;
 
-        const textContent = await page.getTextContent();
-        await pdfjsLib.renderTextLayer({
-          textContent,
+        await new TextLayer({
+          textContentSource: page.streamTextContent(),
           container: textLayer,
           viewport,
-          textDivs: [],
-        }).promise;
+        }).render();
 
         const annotations = await page.getAnnotations();
         annotations
-          .map((annotation) => createLinkAnnotation(annotation, viewport, pdfjsLib))
-          .filter(Boolean)
+          .map((annotation) => createLinkAnnotation(annotation, viewport))
+          .filter((link) => link !== null)
           .forEach((link) => annotationLayer.appendChild(link));
       }
     } catch (error) {
