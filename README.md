@@ -5,6 +5,12 @@ Source for the personal portfolio at https://www.bisdorf.org.
 The site presents software engineering projects, professional experience, a resume, and selected
 public artifacts. It is built as a static Astro website and deployed through Cloudflare Pages.
 
+## About Project
+
+A portfolio entry starts as structured content and ends as a static page. Each project has a record for the index and can also carry a longer explanation, highlights, media or links. This lets a visitor scan the catalog by subject and then open an individual project to see what was built.
+
+To trace one entry, find its ID in [data/projects.sql](data/projects.sql), then look for the same ID in [data/project-details.sql](data/project-details.sql). The first file supplies catalog metadata and resource links. The second supplies project-specific narrative. Both feed the site at build time, so a content change needs a new build before visitors see it.
+
 ## Technology and deployment
 
 - **Frontend:** Astro 7, TypeScript, HTML, CSS, and browser JavaScript.
