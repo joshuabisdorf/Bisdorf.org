@@ -21,7 +21,7 @@ Use Node.js **22.22.0 or newer** (see **.nvmrc**) and npm.
 
 ```bash
 git clone https://github.com/joshuabisdorf/bisdorf-org.git
-cd Bisdorf.org
+cd bisdorf-org
 npm ci
 npm run dev
 ```
