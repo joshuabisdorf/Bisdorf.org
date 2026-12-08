@@ -28,7 +28,8 @@
   "author": "Joshua Bisdorf",
   "license": "Apache-2.0",
   "dependencies": {
-    "astro": "^7.4.8"
+    "astro": "^7.4.8",
+    "pdfjs-dist": "6.5.438"
   },
   "devDependencies": {
     "prettier": "^3.10.1",
