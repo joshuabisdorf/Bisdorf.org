@@ -17,7 +17,7 @@ Image filenames match their repositories where known. Other images use the proje
 | `cse-simulator-vr-game` | `umich-eecs-extended-reality-project01-cse-simulator.webp` | 143.4 KB | `futuristic_vr_classroom_with_holographic_interface.png` |
 | `dancear` | `umich-eecs-extended-reality-project03-dancear.webp` | 109.1 KB | `futuristic_dance_training_with_ar_overlays.png` |
 | `debugging-automation` | `umich-eecs-software-engineering-homework05-debugging-automation.webp` | 96.3 KB | `automated_debugging_and_root_cause_analysis.png` |
-| `decrypting-blockchain-the-art-of-the-steal` | `decrypting-blockchain-the-art-of-the-steal.webp` | 93.2 KB | `cryptocurrency_forensic_analysis_dashboard.png` |
+| `decrypting-blockchain-the-art-of-the-steal` | `umich-eecs-cryptography-project-decrypting-blockchain.webp` | 93.2 KB | `cryptocurrency_forensic_analysis_dashboard.png` |
 | `defect-detection` | `umich-eecs-software-engineering-homework04-defect-detection.webp` | 106.6 KB | `industrial_defect_inspection_interface_design.png` |
 | `detecting-dirty-dish-culprits` | `umich-eecs-computer-vision-project01-detecting-dirty-dish-culprits.webp` | 101.2 KB | `surveillance_dashboard_in_a_kitchen_setting.png` |
 | `digital-forensics` | `umich-eecs-computer-security-project05-digital-forensics.webp` | 89.8 KB | `cyber_forensics_investigation_dashboard_ui.png` |
@@ -33,7 +33,7 @@ Image filenames match their repositories where known. Other images use the proje
 | `mutation-testing` | `umich-eecs-software-engineering-homework03-mutation-testing.webp` | 86.6 KB | `mutation_testing_dashboard_overview.png` |
 | `network-security` | `umich-eecs-computer-security-project03-network-security.webp` | 105.7 KB | `cybersecurity_network_operations_center_dashboard.png` |
 | `office-hours-queue-web-app` | `umich-eecs-programming-and-data-structures-project04-web.webp` | 61.4 KB | `modern_office_hours_dashboard_interface.png` |
-| `open-source-contribution` | `Signal-Desktop.webp` | 90.7 KB | `github_dark_mode_workflow_dashboard.png` |
+| `open-source-contribution` | `umich-eecs-software-engineering-homework06-open-source-contribution.webp` | 90.7 KB | `github_dark_mode_workflow_dashboard.png` |
 | `pokemon` | `umich-eecs-data-structures-and-algorithms-project04-pokemon.webp` | 169.6 KB | `fantasy_battle_strategy_and_team_roster.png` |
 | `priority-queues` | `umich-eecs-data-structures-and-algorithms-project02b-priority-queues.webp` | 100.0 KB | `priority_queue_operations_and_heap_tutorial.png` |
 | `renee` | `umich-eecs-logic-design-project03b-renee.webp` | 66.8 KB | `futuristic_ai_assistant_dashboard_design.png` |
@@ -42,7 +42,7 @@ Image filenames match their repositories where known. Other images use the proje
 | `selector` | `umich-eecs-logic-design-project01-selector.webp` | 67.6 KB | `4_1_multiplexer_selector_diagram.png` |
 | `sequential-calculator` | `umich-eecs-logic-design-project07-sequential-calculator.webp` | 121.2 KB | `digital_calculator_ui_schematic_design.png` |
 | `sillyql` | `umich-eecs-data-structures-and-algorithms-project03-sillyql.webp` | 85.2 KB | `sillyql_technical_dashboard_interface_design.png` |
-| `solar-powered-emergency-beacon` | `solar-powered-emergency-beacon.webp` | 142.9 KB | `solar_powered_emergency_beacon_design.png` |
+| `solar-powered-emergency-beacon` | `umich-engr-solar-power-project-solar-powered-emergency-beacon.webp` | 142.9 KB | `solar_powered_emergency_beacon_design.png` |
 | `statistics-engine` | `umich-eecs-programming-and-data-structures-project01-statistics.webp` | 101.1 KB | `futuristic_data_analytics_dashboard_interface.png` |
 | `statistics-toolkit` | `umich-eecs-data-structures-and-algorithms-project00-statistics.webp` | 97.9 KB | `statistics_toolkit_dashboard_mockup.png` |
 | `test-automation` | `umich-eecs-software-engineering-homework02-test-automation.webp` | 78.5 KB | `test_automation_dashboard_overview.png` |

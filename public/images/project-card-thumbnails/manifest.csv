@@ -11,7 +11,7 @@ cryptography-attacks,umich-eecs-computer-security-project01-cryptography-attacks
 cse-simulator-vr-game,umich-eecs-extended-reality-project01-cse-simulator.webp,1200x675,143.4,futuristic_vr_classroom_with_holographic_interface.png,1672x941
 dancear,umich-eecs-extended-reality-project03-dancear.webp,1200x675,109.1,futuristic_dance_training_with_ar_overlays.png,1672x941
 debugging-automation,umich-eecs-software-engineering-homework05-debugging-automation.webp,1200x675,96.3,automated_debugging_and_root_cause_analysis.png,1672x941
-decrypting-blockchain-the-art-of-the-steal,decrypting-blockchain-the-art-of-the-steal.webp,1200x675,93.2,cryptocurrency_forensic_analysis_dashboard.png,1672x941
+decrypting-blockchain-the-art-of-the-steal,umich-eecs-cryptography-project-decrypting-blockchain.webp,1200x675,93.2,cryptocurrency_forensic_analysis_dashboard.png,1672x941
 defect-detection,umich-eecs-software-engineering-homework04-defect-detection.webp,1200x675,106.6,industrial_defect_inspection_interface_design.png,1672x941
 detecting-dirty-dish-culprits,umich-eecs-computer-vision-project01-detecting-dirty-dish-culprits.webp,1200x675,101.2,surveillance_dashboard_in_a_kitchen_setting.png,1672x941
 digital-forensics,umich-eecs-computer-security-project05-digital-forensics.webp,1200x675,89.8,cyber_forensics_investigation_dashboard_ui.png,1672x941
@@ -27,7 +27,7 @@ multiplication-in-assembly,umich-eecs-computer-organization-project01m-lc2k-pipe
 mutation-testing,umich-eecs-software-engineering-homework03-mutation-testing.webp,1200x675,86.6,mutation_testing_dashboard_overview.png,1672x941
 network-security,umich-eecs-computer-security-project03-network-security.webp,1200x675,105.7,cybersecurity_network_operations_center_dashboard.png,1672x941
 office-hours-queue-web-app,umich-eecs-programming-and-data-structures-project04-web.webp,1200x675,61.4,modern_office_hours_dashboard_interface.png,1672x941
-open-source-contribution,Signal-Desktop.webp,1200x675,90.7,github_dark_mode_workflow_dashboard.png,1672x941
+open-source-contribution,umich-eecs-software-engineering-homework06-open-source-contribution.webp,1200x675,90.7,github_dark_mode_workflow_dashboard.png,1672x941
 pokemon,umich-eecs-data-structures-and-algorithms-project04-pokemon.webp,1200x675,169.6,fantasy_battle_strategy_and_team_roster.png,1672x941
 priority-queues,umich-eecs-data-structures-and-algorithms-project02b-priority-queues.webp,1200x675,100.0,priority_queue_operations_and_heap_tutorial.png,1672x941
 renee,umich-eecs-logic-design-project03b-renee.webp,1200x675,66.8,futuristic_ai_assistant_dashboard_design.png,1672x941
@@ -36,7 +36,7 @@ robbie,umich-eecs-logic-design-project03a-robbie.webp,1200x675,76.5,robot_contro
 selector,umich-eecs-logic-design-project01-selector.webp,1200x675,67.6,4_1_multiplexer_selector_diagram.png,1672x941
 sequential-calculator,umich-eecs-logic-design-project07-sequential-calculator.webp,1200x675,121.2,digital_calculator_ui_schematic_design.png,1672x941
 sillyql,umich-eecs-data-structures-and-algorithms-project03-sillyql.webp,1200x675,85.2,sillyql_technical_dashboard_interface_design.png,1672x941
-solar-powered-emergency-beacon,solar-powered-emergency-beacon.webp,1200x675,142.9,solar_powered_emergency_beacon_design.png,1672x941
+solar-powered-emergency-beacon,umich-engr-solar-power-project-solar-powered-emergency-beacon.webp,1200x675,142.9,solar_powered_emergency_beacon_design.png,1672x941
 statistics-engine,umich-eecs-programming-and-data-structures-project01-statistics.webp,1200x675,101.1,futuristic_data_analytics_dashboard_interface.png,1672x941
 statistics-toolkit,umich-eecs-data-structures-and-algorithms-project00-statistics.webp,1200x675,97.9,statistics_toolkit_dashboard_mockup.png,1672x941
 test-automation,umich-eecs-software-engineering-homework02-test-automation.webp,1200x675,78.5,test_automation_dashboard_overview.png,1672x941
