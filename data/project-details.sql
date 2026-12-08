@@ -8,7 +8,7 @@ DROP TABLE IF EXISTS project_highlights;
 DROP TABLE IF EXISTS project_page_copy;
 
 CREATE TABLE project_page_copy (
-  project_id TEXT PRIMARY KEY,
+  project_id TEXT PRIMARY KEY NOT NULL,
   overview TEXT,
   what_built TEXT,
   FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE
