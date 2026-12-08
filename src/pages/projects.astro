@@ -332,7 +332,6 @@ const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.titl
 
   function updateProjects() {
     const query = searchInput.value.trim().toLowerCase();
-    updateFacetOptions();
 
     const organization = organizationSelect.value;
     const course = courseSelect.value;
@@ -351,17 +350,27 @@ const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.titl
       return visible;
     });
 
-    [...cards].sort(compareCards).forEach((card) => list.append(card));
     count.textContent = `Showing ${visibleCards.length} project${visibleCards.length === 1 ? '' : 's'}.`;
     empty.hidden = visibleCards.length !== 0;
   }
 
-  [searchInput, organizationSelect, courseSelect, languageSelect, sortSelect].forEach((control) => {
-    control.addEventListener('input', updateProjects);
-    control.addEventListener('change', updateProjects);
+  function sortProjects() {
+    [...cards].sort(compareCards).forEach((card) => list.append(card));
+  }
+
+  function updateFilters() {
+    updateFacetOptions();
+    updateProjects();
+  }
+
+  searchInput.addEventListener('input', updateProjects);
+  sortSelect.addEventListener('change', sortProjects);
+  [organizationSelect, courseSelect, languageSelect].forEach((control) => {
+    control.addEventListener('change', updateFilters);
   });
 
-  updateProjects();
+  sortProjects();
+  updateFilters();
 </script>
 
 <style>
@@ -417,7 +426,7 @@ const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.titl
     padding-right: 3rem;
   }
 
-  .project-search-clear {
+  .project-search-clear:not([hidden]) {
     position: absolute;
     right: 0.65rem;
     top: 50%;
