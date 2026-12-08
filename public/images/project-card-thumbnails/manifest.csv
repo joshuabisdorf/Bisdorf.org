@@ -1,6 +1,6 @@
 slug,output_file,output_dimensions,size_kb,source_file,source_dimensions
 a-new-heap,umich-eecs-data-structures-and-algorithms-project02a-a-new-heap.webp,1200x675,71.9,binary_heap_operation_and_visualization.png,1672x941
-a2-go,a2-go.webp,1200x675,150.1,ar_campus_exploration_game_mockup.png,1672x941
+a2-go,umich-eecs-extended-reality-project02-a2-go.webp,1200x675,150.1,ar_campus_exploration_game_mockup.png,1672x941
 advanced-lc2k-assembler,umich-eecs-computer-organization-project02a-advanced-lc2k-assembler.webp,1200x675,104.9,lc2k_assembly_pipeline_diagram.png,1672x941
 application-security-exploits,umich-eecs-computer-security-project04-application-security-exploits.webp,1200x675,122.8,cybersecurity_workspace_and_exploit_chain.png,1672x941
 back-to-the-ship,umich-eecs-data-structures-and-algorithms-project01-back-to-the-ship.webp,1200x675,106.3,pathfinding_algorithm_visualization_dashboard.png,1672x941
@@ -8,8 +8,8 @@ bisdorf-org,bisdorf-org.webp,1200x675,73.9,dark_theme_developer_portfolio_showca
 cache-simulator,umich-eecs-computer-organization-project04-cache-simulator.webp,1200x675,84.0,cache_memory_lookup_diagram.png,1672x941
 combinational-calculator,umich-eecs-logic-design-project04-combinational-calculator.webp,1200x675,77.1,futuristic_digital_logic_circuit_interface.png,1672x941
 cryptography-attacks,umich-eecs-computer-security-project01-cryptography-attacks.webp,1200x675,122.1,cryptography_attack_and_defense_infographic.png,1672x941
-cse-simulator-vr-game,cse-simulator-vr-game.webp,1200x675,143.4,futuristic_vr_classroom_with_holographic_interface.png,1672x941
-dancear,umich-eecs-extended-reality-for-social-impact-project01-dancear-fitness.webp,1200x675,109.1,futuristic_dance_training_with_ar_overlays.png,1672x941
+cse-simulator-vr-game,umich-eecs-extended-reality-project01-cse-simulator.webp,1200x675,143.4,futuristic_vr_classroom_with_holographic_interface.png,1672x941
+dancear,umich-eecs-extended-reality-project03-dancear.webp,1200x675,109.1,futuristic_dance_training_with_ar_overlays.png,1672x941
 debugging-automation,umich-eecs-software-engineering-homework05-debugging-automation.webp,1200x675,96.3,automated_debugging_and_root_cause_analysis.png,1672x941
 decrypting-blockchain-the-art-of-the-steal,decrypting-blockchain-the-art-of-the-steal.webp,1200x675,93.2,cryptocurrency_forensic_analysis_dashboard.png,1672x941
 defect-detection,umich-eecs-software-engineering-homework04-defect-detection.webp,1200x675,106.6,industrial_defect_inspection_interface_design.png,1672x941

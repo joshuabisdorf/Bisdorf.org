@@ -6,7 +6,7 @@ Image filenames match their repositories where known. Other images use the proje
 | Slug | File | Size | Source file |
 |---|---:|---:|---|
 | `a-new-heap` | `umich-eecs-data-structures-and-algorithms-project02a-a-new-heap.webp` | 71.9 KB | `binary_heap_operation_and_visualization.png` |
-| `a2-go` | `a2-go.webp` | 150.1 KB | `ar_campus_exploration_game_mockup.png` |
+| `a2-go` | `umich-eecs-extended-reality-project02-a2-go.webp` | 150.1 KB | `ar_campus_exploration_game_mockup.png` |
 | `advanced-lc2k-assembler` | `umich-eecs-computer-organization-project02a-advanced-lc2k-assembler.webp` | 104.9 KB | `lc2k_assembly_pipeline_diagram.png` |
 | `application-security-exploits` | `umich-eecs-computer-security-project04-application-security-exploits.webp` | 122.8 KB | `cybersecurity_workspace_and_exploit_chain.png` |
 | `back-to-the-ship` | `umich-eecs-data-structures-and-algorithms-project01-back-to-the-ship.webp` | 106.3 KB | `pathfinding_algorithm_visualization_dashboard.png` |
@@ -14,8 +14,8 @@ Image filenames match their repositories where known. Other images use the proje
 | `cache-simulator` | `umich-eecs-computer-organization-project04-cache-simulator.webp` | 84.0 KB | `cache_memory_lookup_diagram.png` |
 | `combinational-calculator` | `umich-eecs-logic-design-project04-combinational-calculator.webp` | 77.1 KB | `futuristic_digital_logic_circuit_interface.png` |
 | `cryptography-attacks` | `umich-eecs-computer-security-project01-cryptography-attacks.webp` | 122.1 KB | `cryptography_attack_and_defense_infographic.png` |
-| `cse-simulator-vr-game` | `cse-simulator-vr-game.webp` | 143.4 KB | `futuristic_vr_classroom_with_holographic_interface.png` |
-| `dancear` | `umich-eecs-extended-reality-for-social-impact-project01-dancear-fitness.webp` | 109.1 KB | `futuristic_dance_training_with_ar_overlays.png` |
+| `cse-simulator-vr-game` | `umich-eecs-extended-reality-project01-cse-simulator.webp` | 143.4 KB | `futuristic_vr_classroom_with_holographic_interface.png` |
+| `dancear` | `umich-eecs-extended-reality-project03-dancear.webp` | 109.1 KB | `futuristic_dance_training_with_ar_overlays.png` |
 | `debugging-automation` | `umich-eecs-software-engineering-homework05-debugging-automation.webp` | 96.3 KB | `automated_debugging_and_root_cause_analysis.png` |
 | `decrypting-blockchain-the-art-of-the-steal` | `decrypting-blockchain-the-art-of-the-steal.webp` | 93.2 KB | `cryptocurrency_forensic_analysis_dashboard.png` |
 | `defect-detection` | `umich-eecs-software-engineering-homework04-defect-detection.webp` | 106.6 KB | `industrial_defect_inspection_interface_design.png` |
