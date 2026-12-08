@@ -14,7 +14,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section class="about-photo-strip container" aria-label="Photos of Joshua Bisdorf">
     <figure>
       <img
-        src="/images/joshua-arizona.jpg"
+        src="/images/joshua-arizona-536.webp"
+        srcset="/images/joshua-arizona-536.webp 536w, /images/joshua-arizona-736.webp 736w, /images/joshua-arizona-1080.webp 1080w, /images/joshua-arizona-1600.webp 1600w, /images/joshua-arizona-2160.webp 2160w"
+        sizes="auto, (max-width: 760px) calc(100vw - 2rem), min(532px, calc(50vw - 1.5rem))"
         alt="Joshua Bisdorf standing in the Arizona desert"
         loading="lazy"
       />
@@ -22,7 +24,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </figure>
     <figure>
       <img
-        src="/images/joshua-bjj.jpg"
+        src="/images/joshua-bjj-536.webp"
+        srcset="/images/joshua-bjj-536.webp 536w, /images/joshua-bjj-736.webp 736w, /images/joshua-bjj-1024.webp 1024w"
+        sizes="auto, (max-width: 760px) calc(100vw - 2rem), min(532px, calc(50vw - 1.5rem))"
         alt="Joshua Bisdorf at a Brazilian Jiu-Jitsu tournament"
         loading="lazy"
       />
