@@ -5,14 +5,14 @@ DROP TABLE IF EXISTS project_technologies;
 DROP TABLE IF EXISTS projects;
 
 CREATE TABLE projects (
-  id TEXT PRIMARY KEY,
+  id TEXT PRIMARY KEY NOT NULL,
   title TEXT NOT NULL,
   organization TEXT NOT NULL,
   classification TEXT NOT NULL,
   season TEXT,
   summary TEXT NOT NULL,
   detail_slug TEXT NOT NULL,
-  detail_path TEXT NOT NULL,
+  detail_path TEXT NOT NULL UNIQUE,
   detail_mode TEXT NOT NULL,
   featured INTEGER DEFAULT 0,
   image_src TEXT,
@@ -38,6 +38,7 @@ CREATE TABLE project_resources (
   kind TEXT NOT NULL,
   note TEXT,
   position INTEGER NOT NULL,
+  UNIQUE (project_id, position),
   FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE
 );
 

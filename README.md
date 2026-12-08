@@ -79,9 +79,9 @@ The seed currently uses the following tables:
 - **project_extra_sections:** longer titled sections for project details.
 - **project_embedded_videos:** embedded video metadata.
 
-The TypeScript seed reader parses the repository's simple SQL INSERT conventions. Preserve the
-column order, numeric positions, and single-quoted string syntax already in use. Escape SQL
-apostrophes as doubled single quotes.
+At build time Node executes the two seeds in an in-memory SQLite database. SQLite enforces
+primary keys, foreign keys, unique project paths, and per-project positions. The static site
+requires no database service.
 
 See [the SQL data guide](data/README.md) for the update process.
 

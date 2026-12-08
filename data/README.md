@@ -23,7 +23,7 @@ The project index and sitemap use the same loaded project collection.
 3. Reuse the same project ID in both files. Keep **position** values unique within each
    project/table so display order stays predictable.
 4. Preserve SQL string syntax: wrap text in single quotes and represent an apostrophe as two
-   single quotes. The TypeScript loader parses simple INSERT statements, not arbitrary SQL.
+   single quotes. Both seeds execute in order in a fresh SQLite database during each build.
 5. Add missing images to **public/images/project-card-thumbnails/**, or use explicit image
    metadata pointing to another existing static asset.
 
