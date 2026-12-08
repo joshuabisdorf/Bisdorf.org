@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import path from 'node:path';
+import { DatabaseSync, type SQLOutputValue } from 'node:sqlite';
 
 export type ProjectResourceKind =
   'artifact' | 'repository' | 'specification' | 'website' | 'video' | 'resource';
@@ -64,7 +64,6 @@ export type ProjectCourseClassificationOption = {
   classification: string;
 };
 
-type SqlValue = string | number | null;
 type ResourceRow = ProjectResource & { position: number };
 type TechnologyRow = { technology: string; position: number };
 type HighlightRow = { body: string; position: number };
@@ -217,32 +216,38 @@ export function getProjectCourseClassificationOptions(
 }
 
 /**
- * Read the two SQL seeds and construct project data for the static build.
- *
- * Resources, technologies, highlights, and additional sections are sorted by
- * their SQL positions. This reader accepts the repository's INSERT format;
- * it is not a general-purpose SQL engine.
+ * Execute the committed seeds in a fresh database for each build. SQLite
+ * checks keys and relationships before Astro receives the project collection.
  */
 function loadProjectsFromSql(): Project[] {
-  const sql =
-    readSqlSeed('data/projects.sql', true) + '\n' + readSqlSeed('data/project-details.sql', false);
+  const db = new DatabaseSync(':memory:', { enableForeignKeyConstraints: true });
+  try {
+    for (const file of ['data/projects.sql', 'data/project-details.sql']) {
+      db.exec(fs.readFileSync(file, 'utf8'));
+    }
+    return readProjects(db);
+  } finally {
+    db.close();
+  }
+}
+
+function readProjects(db: DatabaseSync): Project[] {
   const drafts = new Map<string, ProjectDraft>();
 
-  for (const values of matchInsertValues(sql, 'projects')) {
-    const row = parseSqlValues(values);
-    const id = asString(row[0]);
-    const title = asString(row[1]);
-    const organization = asString(row[2]);
-    const classification = asString(row[3]);
-    const season = asOptionalString(row[4]);
-    const summary = asString(row[5]);
-    const detailSlug = asString(row[6]);
-    const detailPath = asString(row[7]);
-    const featured = Boolean(asNumber(row[9]));
-    const imageSrc = asOptionalString(row[10]);
-    const imageAlt = asOptionalString(row[11]);
-    const imageLabel = asOptionalString(row[12]);
-    const imageAccent = asOptionalString(row[13]);
+  for (const row of db.prepare('SELECT * FROM projects').all()) {
+    const id = asString(row.id);
+    const title = asString(row.title);
+    const organization = asString(row.organization);
+    const classification = asString(row.classification);
+    const season = asOptionalString(row.season);
+    const summary = asString(row.summary);
+    const detailSlug = asString(row.detail_slug);
+    const detailPath = asString(row.detail_path);
+    const featured = Boolean(asNumber(row.featured));
+    const imageSrc = asOptionalString(row.image_src);
+    const imageAlt = asOptionalString(row.image_alt);
+    const imageLabel = asOptionalString(row.image_label);
+    const imageAccent = asOptionalString(row.image_accent);
     const image = buildImage({ imageSrc, imageAlt, imageLabel, imageAccent });
 
     drafts.set(id, {
@@ -268,109 +273,102 @@ function loadProjectsFromSql(): Project[] {
     });
   }
 
-  for (const values of matchInsertValues(sql, 'project_technologies')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_technologies').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
     project.technologyRows.push({
-      technology: asString(row[1]),
-      position: asNumber(row[2]),
+      technology: asString(row.technology),
+      position: asNumber(row.position),
     });
   }
 
-  for (const values of matchInsertValues(sql, 'project_resources')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_resources').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
-    const href = asOptionalString(row[2]);
-    const note = asOptionalString(row[4]);
+    const href = asOptionalString(row.href);
+    const note = asOptionalString(row.note);
     const resource = normalizeProjectResource(project, {
-      label: asString(row[1]),
+      label: asString(row.label),
       ...(href ? { href } : {}),
-      kind: asString(row[3]) as ProjectResourceKind,
+      kind: asString(row.kind) as ProjectResourceKind,
       ...(note ? { note } : {}),
-      position: asNumber(row[5]),
+      position: asNumber(row.position),
     });
 
     project.resourceRows.push(resource);
   }
 
-  for (const values of matchInsertValues(sql, 'project_page_copy')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_page_copy').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
-    project.overview = asOptionalString(row[1]);
-    project.whatBuilt = asOptionalString(row[2]);
+    project.overview = asOptionalString(row.overview);
+    project.whatBuilt = asOptionalString(row.what_built);
   }
 
-  for (const values of matchInsertValues(sql, 'project_highlights')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_highlights').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
     project.highlightRows.push({
-      body: asString(row[1]),
-      position: asNumber(row[2]),
+      body: asString(row.body),
+      position: asNumber(row.position),
     });
   }
 
-  for (const values of matchInsertValues(sql, 'project_extra_details')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_extra_details').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
     project.extraDetailRows.push({
-      label: asString(row[1]),
-      value: asString(row[2]),
-      position: asNumber(row[3]),
+      label: asString(row.label),
+      value: asString(row.value),
+      position: asNumber(row.position),
     });
   }
 
-  for (const values of matchInsertValues(sql, 'project_extra_sections')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_extra_sections').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
     project.extraSectionRows.push({
-      title: asString(row[1]),
-      content: asString(row[2]),
-      position: asNumber(row[3]),
+      title: asString(row.title),
+      content: asString(row.content),
+      position: asNumber(row.position),
     });
   }
 
-  for (const values of matchInsertValues(sql, 'project_embedded_videos')) {
-    const row = parseSqlValues(values);
-    const project = drafts.get(asString(row[0]));
+  for (const row of db.prepare('SELECT * FROM project_embedded_videos').all()) {
+    const project = drafts.get(asString(row.project_id));
 
     if (!project) {
       continue;
     }
 
     project.embeddedVideoRows.push({
-      title: asString(row[1]),
-      src: asString(row[2]),
-      position: asNumber(row[3]),
+      title: asString(row.title),
+      src: asString(row.src),
+      position: asNumber(row.position),
     });
   }
 
@@ -443,30 +441,6 @@ function isRestrictedCourseworkRepository(
   );
 }
 
-/**
- * Read a SQL seed from the repository root.
- *
- * @param required - Throw if a required seed is missing; otherwise return an empty string.
- * @throws Error when the required seed cannot be found.
- */
-function readSqlSeed(relativeFilePath: string, required: boolean): string {
-  const candidatePaths = [
-    path.join(process.cwd(), relativeFilePath),
-    path.resolve(relativeFilePath),
-  ];
-  const sqlPath = candidatePaths.find((candidatePath) => fs.existsSync(candidatePath));
-
-  if (!sqlPath) {
-    if (required) {
-      throw new Error(`Missing project SQL seed: ${relativeFilePath}`);
-    }
-
-    return '';
-  }
-
-  return fs.readFileSync(sqlPath, 'utf8');
-}
-
 function buildImage({
   imageSrc,
   imageAlt,
@@ -486,89 +460,7 @@ function buildImage({
   };
 }
 
-/** Extract values for INSERT statements targeting one seed table. */
-function matchInsertValues(sql: string, tableName: string): string[] {
-  const insertPattern = new RegExp(
-    `INSERT\\s+INTO\\s+${tableName}\\s*\\([^)]*\\)\\s+VALUES\\s*\\(([\\s\\S]*?)\\);`,
-    'g',
-  );
-  const values: string[] = [];
-
-  for (const match of sql.matchAll(insertPattern)) {
-    values.push(match[1]);
-  }
-
-  return values;
-}
-
-/**
- * Parse a simple SQL VALUES tuple, preserving commas inside quoted strings.
- *
- * Doubled single quotes represent a literal apostrophe. Only the committed
- * seed file convention is supported.
- */
-function parseSqlValues(values: string): SqlValue[] {
-  const parsed: SqlValue[] = [];
-  let token = '';
-  let inString = false;
-
-  for (let index = 0; index < values.length; index += 1) {
-    const character = values[index];
-    const nextCharacter = values[index + 1];
-
-    if (inString) {
-      if (character === "'" && nextCharacter === "'") {
-        token += "'";
-        index += 1;
-        continue;
-      }
-
-      if (character === "'") {
-        inString = false;
-        continue;
-      }
-
-      token += character;
-      continue;
-    }
-
-    if (character === "'") {
-      inString = true;
-      continue;
-    }
-
-    if (character === ',') {
-      parsed.push(parseSqlToken(token));
-      token = '';
-      continue;
-    }
-
-    token += character;
-  }
-
-  parsed.push(parseSqlToken(token));
-
-  return parsed;
-}
-
-/** Interpret NULL and numeric tokens; otherwise retain the trimmed string. */
-function parseSqlToken(token: string): SqlValue {
-  const trimmed = token.trim();
-
-  if (!trimmed || trimmed.toUpperCase() === 'NULL') {
-    return null;
-  }
-
-  const numericValue = Number(trimmed);
-
-  if (Number.isFinite(numericValue)) {
-    return numericValue;
-  }
-
-  return trimmed;
-}
-
-function asString(value: SqlValue): string {
+function asString(value: SQLOutputValue): string {
   if (typeof value === 'string') {
     return value;
   }
@@ -580,13 +472,13 @@ function asString(value: SqlValue): string {
   return '';
 }
 
-function asOptionalString(value: SqlValue): string | undefined {
+function asOptionalString(value: SQLOutputValue): string | undefined {
   const stringValue = asString(value).trim();
 
   return stringValue || undefined;
 }
 
-function asNumber(value: SqlValue): number {
+function asNumber(value: SQLOutputValue): number {
   if (typeof value === 'number') {
     return value;
   }
