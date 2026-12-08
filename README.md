@@ -61,7 +61,7 @@ Astro loads them at build time using **src/data/projects.ts**:
 | **src/pages/projects/[...slug].astro**     | Generates each project URL from the SQL-backed project list                              |
 | **src/components/ProjectDetailPage.astro** | Renders the shared project details, highlights, media, and resources                     |
 | **src/pages/projects.astro**               | Renders the searchable, filterable project index                                         |
-| **src/pages/sitemap.xml.ts**               | Generates the sitemap using the same SQL-backed project routes                           |
+| **src/pages/sitemap.xml.ts**               | Lists the main-page and project sitemaps                                                 |
 
 There is **no Markdown project content collection** and no separate SQL database to initialize.
 The empty **src/content.config.ts** does not supply project metadata. A legacy
@@ -128,7 +128,7 @@ override its path and alt text. See
 
 - **src/layouts/BaseLayout.astro** owns shared metadata, layouts, and initial theme selection.
 - **src/components/Navbar.astro** manages navigation and persisted light/dark theme choice.
-- **src/pages/sitemap.xml.ts** generates canonical sitemap URLs from base and project routes.
+- **src/pages/sitemap.xml.ts** indexes **/pages/sitemap.xml** for main pages and **/projects/sitemap.xml** for SQL-backed project details.
 - **public/\_headers** defines Cloudflare Pages response security headers, including Content
   Security Policy, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, and
   X-Frame-Options.

@@ -79,14 +79,28 @@ function main() {
     }
   }
 
-  const sitemap = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
-  const locPattern = /<loc>(https:\/\/www\.bisdorf\.org[^<]*)<\/loc>/g;
-  const sitemapUrls = [...sitemap.matchAll(locPattern)].map((match) => match[1]);
-  if (sitemapUrls.length === 0) errors.push('sitemap contains no canonical site URLs');
-
-  for (const url of sitemapUrls) {
-    const path = new URL(url).pathname;
-    if (!resolves(path)) errors.push(`sitemap route does not resolve in build: ${path}`);
+  const site = 'https://www.bisdorf.org';
+  const readLocations = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const index = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
+  const children = readLocations(index);
+  const sitemapUrls = new Set();
+  if (!index.includes('<sitemapindex ') || children.length !== 2)
+    errors.push('invalid sitemap index');
+  for (const child of ['pages/sitemap.xml', 'projects/sitemap.xml']) {
+    if (!children.includes(`${site}/${child}`) || !existsSync(join(DIST, child))) {
+      errors.push(`missing sitemap: ${child}`);
+      continue;
+    }
+    const xml = readFileSync(join(DIST, child), 'utf8');
+    const urls = readLocations(xml);
+    if (!xml.includes('<urlset ') || !urls.length) errors.push(`invalid sitemap: ${child}`);
+    for (const url of urls) {
+      if (!url.startsWith(`${site}/`) || !resolves(new URL(url).pathname)) {
+        errors.push(`unresolved sitemap URL: ${url}`);
+      }
+      if (sitemapUrls.has(url)) errors.push(`duplicate sitemap URL: ${url}`);
+      sitemapUrls.add(url);
+    }
   }
 
   const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
@@ -97,7 +111,7 @@ function main() {
     process.exit(1);
   }
 
-  console.log(`integrity: OK (${htmlFiles.length} HTML files, ${sitemapUrls.length} routes)`);
+  console.log(`integrity: OK (${htmlFiles.length} HTML files, ${sitemapUrls.size} routes)`);
 }
 
 main();
